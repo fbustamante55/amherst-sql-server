@@ -1,9 +1,19 @@
-# Amherst: base de datos en SQL Server
+# Amherst: base de datos para una clínica
 
-Base de datos para una clínica (`SC404_PROYECTO_AMHERST`). Proyecto de curso.
+Base de datos en SQL Server para administrar una clínica: pacientes, doctores, citas, horarios, facturas, productos y proveedores. Proyecto de curso hecho en equipo.
+
+## Tecnologías
+SQL Server y T-SQL.
 
 ## Qué incluye
-Tablas, vistas, triggers, procedimientos almacenados y 10 funciones, por ejemplo para calcular la edad de un paciente, validar la disponibilidad de una cita o revisar el vencimiento de un producto.
+- 24 tablas relacionadas y 5 vistas.
+- Procedimientos almacenados para insertar, actualizar y borrar registros.
+- Triggers y una tabla de auditoría.
+- 10 funciones. Por ejemplo: edad de un paciente, disponibilidad de una cita, promedio de evaluación de un doctor y vencimiento de un producto.
 
-## Cómo usarla
-Abrir `amherst.sql` en SQL Server Management Studio y ejecutarlo. Los datos son de ejemplo.
+## Cómo ejecutarlo
+1. Abrir `amherst.sql` en SQL Server Management Studio.
+2. Ejecutarlo. Crea la base `SC404_PROYECTO_AMHERST` y carga datos de ejemplo.
+
+## Alcance
+Es solo la base de datos: no incluye una aplicación que la use. Los datos son ficticios.
